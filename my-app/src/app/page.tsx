@@ -34,8 +34,7 @@ export default function UsersPage() {
     currentPage * ITEMS_PER_PAGE);
   function handleFilterChange() {
     setCurrentPage(1);}
-  return (
-    <div className="min-h-screen bg-gray-50 flex flex-col" dir="rtl">
+  return (<div className="min-h-screen bg-gray-50 flex flex-col" dir="rtl">
       <Navbar/>
       <div className="flex flex-1">
         <Sidebar />
@@ -59,6 +58,6 @@ export default function UsersPage() {
           </main>
         </div>
       </div>
-      <Footer />
+      <Footer/>
     </div>
   );}

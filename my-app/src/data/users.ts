@@ -1,8 +1,7 @@
 import { User } from "@/types/user";
 
 export const users: User[] = [
-  {
-    id: 1,
+  {id: 1,
     name: "أحمد يوسف",
     email: "ahmed.y@example.com",
     role: "مدير",
@@ -10,8 +9,7 @@ export const users: User[] = [
     joinDate: "12 أكتوبر 2023",
     permissions: ["قراءة", "كتابة", "حذف"],
   },
-  {
-    id: 2,
+  {id: 2,
     name: "ليلى حمدان",
     email: "laylah@example.com",
     role: "عضو",
@@ -19,8 +17,7 @@ export const users: User[] = [
     joinDate: "05 نوفمبر 2023",
     permissions: ["قراءة"],
   },
-  {
-    id: 3,
+  {id: 3,
     name: "طارق محمود",
     email: "tariqmahmoud@example.com",
     role: "غير محدد",
@@ -28,8 +25,7 @@ export const users: User[] = [
     joinDate: "28 سبتمبر 2023",
     permissions: ["قراءة", "كتابة"],
   },
-  {
-    id: 4,
+  {id: 4,
     name: "سارة الأمين",
     email: "sara.alamin@example.com",
     role: "عضو",
@@ -37,8 +33,7 @@ export const users: User[] = [
     joinDate: "01 ديسمبر 2023",
     permissions: ["قراءة", "كتابة"],
   },
-  {
-    id: 5,
+  {id: 5,
     name: "خالد النمر",
     email: "khaled.n@example.com",
     role: "مدير",
@@ -46,8 +41,7 @@ export const users: User[] = [
     joinDate: "15 أكتوبر 2023",
     permissions: ["قراءة", "كتابة", "حذف"],
   },
-  {
-    id: 6,
+  {id: 6,
     name: "منى العتيبي",
     email: "mona.e@example.com",
     role: "عضو",
@@ -55,8 +49,7 @@ export const users: User[] = [
     joinDate: "20 نوفمبر 2023",
     permissions: ["قراءة"],
   },
-  {
-    id: 7,
+  {id: 7,
     name: "فيصل القحطاني",
     email: "faisal.q@example.com",
     role: "عضو",
@@ -64,8 +57,7 @@ export const users: User[] = [
     joinDate: "08 أكتوبر 2023",
     permissions: ["قراءة", "كتابة"],
   },
-  {
-    id: 8,
+  {id: 8,
     name: "رنا السبيعي",
     email: "rana.s@example.com",
     role: "غير محدد",
@@ -73,8 +65,7 @@ export const users: User[] = [
     joinDate: "03 ديسمبر 2023",
     permissions: [],
   },
-  {
-    id: 9,
+  {id: 9,
     name: "عمر الشمري",
     email: "omar.sh@example.com",
     role: "عضو",

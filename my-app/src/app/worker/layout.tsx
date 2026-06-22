@@ -20,8 +20,7 @@ export default function WorkerLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return (
-    <html lang="ar" dir="rtl">
+  return (<html lang="ar" dir="rtl">
       <body className={`${cairo.variable} font-[family-name:var(--font-cairo)] antialiased bg-gray-50`}>
         <AuthProvider>
           <WorkerProvider>
@@ -29,6 +28,4 @@ export default function WorkerLayout({
           </WorkerProvider>
         </AuthProvider>
       </body>
-    </html>
-  );
-}
+    </html>);}

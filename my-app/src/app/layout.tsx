@@ -14,8 +14,7 @@ export const metadata: Metadata = {
 export default function RootLayout({
   children,
 }: {children: React.ReactNode;}) {
-  return (
-    <html lang="ar" dir="rtl">
+  return (<html lang="ar" dir="rtl">
       <body className={`${cairo.variable} font-[family-name:var(--font-cairo)] antialiased bg-gray-50`}>
         <AuthProvider>
           <UsersProvider>
@@ -23,6 +22,4 @@ export default function RootLayout({
           </UsersProvider>
         </AuthProvider>
       </body>
-    </html>
-  );
-}
+    </html>);}
