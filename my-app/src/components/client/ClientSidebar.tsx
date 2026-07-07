@@ -20,8 +20,7 @@ const navItems = [
     icon: (<svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
           d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-      </svg>
-    ),},
+      </svg>),},
   {label: "المدفوعات",
     href: "/client/payments",
     icon: (<svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -51,8 +50,7 @@ export default function ClientSidebar() {
       <nav className="flex flex-col gap-1 px-2 flex-1">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
-          return (
-            <Link key={item.href}
+          return (<Link key={item.href}
               href={item.href}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors text-sm
                 ${isActive
@@ -63,8 +61,8 @@ export default function ClientSidebar() {
             </Link>);})}
       </nav>
       <div className="px-3 mt-4">
-        <button className="w-full py-2.5 bg-gray-900 hover:bg-gray-800 text-white text-sm font-medium rounded-lg transition-colors hidden md:block">
+        <Link href="/requests" className="w-full py-2.5 bg-gray-900 hover:bg-gray-800 text-white text-sm font-medium rounded-lg transition-colors hidden md:flex items-center justify-center">
           حجز خدمة جديدة
-        </button>
+        </Link>
       </div>
     </aside>);}

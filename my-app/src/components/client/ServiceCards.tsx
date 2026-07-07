@@ -1,5 +1,6 @@
 "use client"; 
 import { useState } from "react";
+import Link from "next/link";
 import { useClient } from "@/context/ClientContext";
 
 const categoryColors: Record<string, string> = {
@@ -64,9 +65,11 @@ export default function ServiceCards() {
               </svg>
               <span className="text-xs text-gray-500">{service.rating}</span>
             </div>
-            <button className="mt-3 w-full py-1.5 bg-gray-900 hover:bg-gray-800 text-white text-xs font-medium rounded-lg transition-colors">
+            <Link
+              href={`/requests?service=${service.category}`}
+              className="mt-3 w-full py-1.5 bg-gray-900 hover:bg-gray-800 text-white text-xs font-medium rounded-lg transition-colors block text-center">
               احجز الآن
-            </button>
+            </Link>
           </div>))}
       </div>
     </div>);}

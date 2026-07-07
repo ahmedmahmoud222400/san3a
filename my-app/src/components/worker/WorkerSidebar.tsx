@@ -40,8 +40,7 @@ const navItems = [
 
 export default function WorkerSidebar() {
   const pathname = usePathname();
-  return (
-    <aside className="w-16 md:w-56 bg-white border-l border-gray-100 flex flex-col py-6 gap-1 shrink-0">
+  return (<aside className="w-16 md:w-56 bg-white border-l border-gray-100 flex flex-col py-6 gap-1 shrink-0">
       <div className="px-4 mb-6 hidden md:flex flex-col items-center text-center gap-2">
         <div className="w-16 h-16 rounded-full bg-gray-300 overflow-hidden">
           <div className="w-full h-full flex items-center justify-center bg-gray-400 text-white text-2xl font-bold">
@@ -56,25 +55,19 @@ export default function WorkerSidebar() {
       <nav className="flex flex-col gap-1 px-2 flex-1">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
-          return (
-            <Link
-              key={item.href}
+          return (<Link key={item.href}
               href={item.href}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors text-sm
                 ${isActive
                   ? "bg-gray-900 text-white"
-                  : "text-gray-500 hover:text-gray-900 hover:bg-gray-100"
-                }`}>
+                  : "text-gray-500 hover:text-gray-900 hover:bg-gray-100"}`}>
               <span className="shrink-0">{item.icon}</span>
               <span className="hidden md:block">{item.label}</span>
-            </Link>
-          );
-        })}
+            </Link> );})}
       </nav>
       <div className="px-3 mt-4">
-        <button className="w-full py-2.5 bg-gray-900 hover:bg-gray-800 text-white text-sm font-medium rounded-lg transition-colors hidden md:block">
+        <Link href="/requests" className="w-full py-2.5 bg-gray-900 hover:bg-gray-800 text-white text-sm font-medium rounded-lg transition-colors hidden md:flex items-center justify-center">
           خدمة جديدة
-        </button>
+        </Link>
       </div>
-    </aside>
-  );}
+    </aside>);}

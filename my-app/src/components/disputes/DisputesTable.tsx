@@ -18,8 +18,7 @@ export default function DisputesTable() {
                 ? "bg-gray-900 text-white"
                 : "bg-white border border-gray-200 text-gray-500 hover:bg-gray-50"}`}>
             {status}
-          </button>
-        ))}
+          </button> ))}
       </div>
       <div className="bg-white rounded-xl border border-gray-100 overflow-hidden">
         <div className="overflow-x-auto">
